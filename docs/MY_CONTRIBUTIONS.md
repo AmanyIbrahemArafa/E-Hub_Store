@@ -60,3 +60,12 @@
 <div align="center">
   <sub>Crafted with dedication by <b>Amany Ibrahim Arafa</b> ✨</sub>
 </div>
+## 🌟 My Contributions & QA Audit (Fork Notes)
+
+> Forked from `yousofsabrah7/E-Hub_Store` for portfolio & QA documentation.
+
+- **Dashboard — Products Track:** Owned product CRUD, filtering, validation, and API/state consistency.
+- **Profile Module:** Maintained profile views, updates, and validation/access edge cases.
+- **End-to-End QA & Cross-Track Reviews:** Tested full user flows and reviewed PRs across all teammates.
+
+📄 **Full Report:** [docs/MY_CONTRIBUTIONS.md](./docs/MY_CONTRIBUTIONS.md)
